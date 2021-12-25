@@ -9,3 +9,16 @@
 9. Da li trebam implementirati i neke detalje poput popusta na vise od 4 ulaznice, skolske prijekcije, penzionere, studente itd?
 10. Koje podatke korisnik mora unijeti pri koristenju aplikacije za kino?
 11. Da li imate još neke posebne zahtjeve koje bi aplikacija morala da realizuje?
+
+### Odgovori:
+1. Da.
+2. Da.
+3. Kino mora imati bar 3 dvorane.
+4. Da. - samo kokice i kolu.
+5. Da. Ne treba implementirati placanje samo rezervisanje, placanje ce se vrstiti na licu mjesta (u kinu).
+6. Aplikacija je za gosta kina.
+7. Da. Također bi trebala aplikacija da računa popust od 30% ukoliko je kupac student.
+8. Samo obicna sjedista su dovoljna.
+9. Da, penzionere i studente 30%, i 20% na sve ulaznice ako je kupovina preko 4 ulaznice.
+10. Korisnik mora imati svoj profil na kojem može editovati ime, prezime, email, datum rodjenja (zbog popusta), student(DA/NE takodjer zbog popusta), username i password.
+11. Aplikacija mora imati početni prozor za Log in sa 2 input polja za username i password.
